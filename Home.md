@@ -1,3 +1,7 @@
+## Links
+
+* https://www.who.int/news/item/23-08-2019-malaria-eradication
+
 ## Challenges
 
 Challenges with this data include:
