@@ -21,3 +21,8 @@ Challenges with this data include:
 * The primary interest in this analysis is the effect of the covariates, not the mortality numbers themselves per say
 * The above point is quite helpful since prediction of the mortality from multinomial probabilities doesn't seem obvious. For example suppose we have probabilities of being in the five categories above, then would that represent a kind of discretised posterior? From that, the midpoint of each category could be taken and multiplied by the probabilities to get an expectation
 * The report `src/numeric-categorical-example` gives an example of the "correct" (I think) way to model a combination of numeric and categorical data: use a parameter for the true value of the categorical data, which you place a (uniform?) prior on to constrain it to the category it is in. This adds quite a lot of parameters though (but they are quite constrained hopefully)
+
+## Resources
+
+* [Model building and assessment of the impact of covariates for disease prevalence mapping in low-resource
+settings: to explain and to predict](https://royalsocietypublishing.org/doi/pdf/10.1098/rsif.2021.0104)
