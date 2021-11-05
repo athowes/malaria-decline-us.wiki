@@ -29,3 +29,4 @@ settings: to explain and to predict](https://royalsocietypublishing.org/doi/pdf/
 * https://becarioprecario.bitbucket.io/inla-gitbook/ch-mixed.html#clinear-fixed-effect
 * [Nonparametric Causal Feature Selection for Spatiotemporal Risk Mapping of Malaria Incidence in Madagascar](https://arxiv.org/abs/2001.07745)
 * [Gaussian Processes for Independence Tests with Non-iid Data in Causal Inference](https://dl.acm.org/doi/10.1145/2806892)
+* [Causal Inference Using Graphical Models with the R Package `pcalg`](https://www.jstatsoft.org/article/view/v047i11)
