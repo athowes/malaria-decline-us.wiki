@@ -27,3 +27,5 @@ Challenges with this data include:
 * [Model building and assessment of the impact of covariates for disease prevalence mapping in low-resource
 settings: to explain and to predict](https://royalsocietypublishing.org/doi/pdf/10.1098/rsif.2021.0104)
 * https://becarioprecario.bitbucket.io/inla-gitbook/ch-mixed.html#clinear-fixed-effect
+* [Nonparametric Causal Feature Selection for Spatiotemporal Risk Mapping of Malaria Incidence in Madagascar](https://arxiv.org/abs/2001.07745)
+* [Gaussian Processes for Independence Tests with Non-iid Data in Causal Inference](https://dl.acm.org/doi/10.1145/2806892)
